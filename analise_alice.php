@@ -6,14 +6,14 @@ $livro = file_get_contents("https://raw.githubusercontent.com/jeffersonchaves/tx
 
     print("6 - O livro tem " . mb_strlen($livro) . " caracteres \n\n ");
 
-//7 - Para reflexão: por que a quantidade de bytes e a quantidade de caracteres são diferentes? R: porque um caractere pode ter mais que um kilobyte.
+//7 - Para reflexão: por que a quantidade de bytes e a quantidade de caracteres são diferentes? R: Em UTF-8, alguns caracteres, como "á", "ç" e "ã", ocupam mais de um byte.
 
 //8 - Quantas linhas possui o livro? Conte as quebras de linha (\n) utilizando substr_count().
     print ("8 - O livro tem" . substr_count($livro, "\n") . "linhas \n\n");
     $numeroAlice = substr_count($livro, "Alice");
 
 // 9 - Quantas vezes o nome Alice aparece no livro? Utilize substr_count() e exiba o resultado no formato: "Alice" aparece X vezes.
-    $numeroAlice = substr_count($livro, "alice");
+    $numeroAlice = substr_count($livro, "Alice");
     print ("9 - \"Alice\" aparece $numeroAlice vezes.\n\n");
 
 //10 - Realize dois novos testes de contagem:
