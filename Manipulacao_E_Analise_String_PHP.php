@@ -43,7 +43,7 @@
 
 //7 - Para reflexão: por que a quantidade de bytes e a quantidade de caracteres são diferentes? R: porque um caractere pode ter mais que um kilobyte.
 
-print("7 - Para reflexão: por que a quantidade de bytes e a quantidade de caracteres são diferentes?\nR: porque um caractere pode ter mais que um kilobyte.");
+    print("7 - Para reflexão: por que a quantidade de bytes e a quantidade de caracteres são diferentes?\nR: porque um caractere pode ter mais que um kilobyte.");
 
 //8 - Quantas linhas possui o livro? Conte as quebras de linha (\n) utilizando substr_count().
     print("8 - O livro tem" . substr_count($livro, "\n") . "linhas \n\n");
@@ -62,10 +62,10 @@ print("7 - Para reflexão: por que a quantidade de bytes e a quantidade de carac
 //10b - Converta todo o texto para letras minúsculas utilizando mb_strtolower() e procure novamente por alice.
     $numeroAlice = substr_count($livroMinusculizado, "alice");
     print ("10.b - \"Alice\" aparece $numeroAlice vezes.\n\n");
-
-print("Explique o que mudou entre os resultados e por quê.\n");
-print("O que fez o resultado mudar foi que \"alice\" e \"Alice\" são contadas como coisas diferentes de acordo com a tabela UTF8.\n");
-print("e que o texto passa a ter a palavra \"alice\" também em letras minúsculas.\n\n");
+    
+    print("Explique o que mudou entre os resultados e por quê.\n");
+    print("O que fez o resultado mudar foi que \"alice\" e \"Alice\" são contadas como coisas diferentes de acordo com a tabela UTF8.\n");
+    print("e que o texto passa a ter a palavra \"alice\" também em letras minúsculas.\n\n");
 
 //11. Quantas palavras terminam com o sufixo mente? Utilize substr_count() para realizar a contagem.
     $sufixoMente = substr_count($livro, "mente");
