@@ -124,7 +124,7 @@ print("e que o texto passa a ter a palavra \"alice\" também em letras minúscul
     $exclamacoes = substr_count($livro, "!");
     $interrogacoes = substr_count($livro, "?");
 
-    print("\n15 - Exclamações: $exclamacoes | Interrogações: $interrogacoes\n");
+    print("\n15 - O livro é mais exclamativo, tendo: \nExclamações: $exclamacoes | Interrogações: $interrogacoes\n");
 
 //R: O livro é mais exclamativo, tem 459 pontos de exclamação e 239 pontos de interrogação.
 //220 pontos de exclamação a mais do que de interrogação.
