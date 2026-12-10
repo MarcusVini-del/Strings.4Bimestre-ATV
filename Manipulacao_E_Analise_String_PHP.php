@@ -43,10 +43,10 @@
 
 //7 - Para reflexão: por que a quantidade de bytes e a quantidade de caracteres são diferentes? R: porque um caractere pode ter mais que um kilobyte.
 
-print("7 - Para reflexão: por que a quantidade de bytes e a quantidade de caracteres são diferentes?\nR: porque um caractere pode ter mais que um kilobyte.")
+print("7 - Para reflexão: por que a quantidade de bytes e a quantidade de caracteres são diferentes?\nR: porque um caractere pode ter mais que um kilobyte.");
 
 //8 - Quantas linhas possui o livro? Conte as quebras de linha (\n) utilizando substr_count().
-    print ("8 - O livro tem" . substr_count($livro, "\n") . "linhas \n\n");
+    print("8 - O livro tem" . substr_count($livro, "\n") . "linhas \n\n");
     $numeroAlice = substr_count($livro, "Alice");
 
 // 9 - Quantas vezes o nome Alice aparece no livro? Utilize substr_count() e exiba o resultado no formato: "Alice" aparece X vezes.
@@ -63,9 +63,9 @@ print("7 - Para reflexão: por que a quantidade de bytes e a quantidade de carac
     $numeroAlice = substr_count($livroMinusculizado, "alice");
     print ("10.b - \"Alice\" aparece $numeroAlice vezes.\n\n");
 
-print("Explique o que mudou entre os resultados e por quê.\n")
-print("O que fez o resultado mudar foi que "alice" e "Alice" são contadas como coisas diferentes de acordo com a tabela UTF8.\n")
-print("e que o texto passa a ter a palavra "alice" também em letras minúsculas.\n\n")
+print("Explique o que mudou entre os resultados e por quê.\n");
+print("O que fez o resultado mudar foi que \"alice\" e \"Alice\" são contadas como coisas diferentes de acordo com a tabela UTF8.\n");
+print("e que o texto passa a ter a palavra \"alice\" também em letras minúsculas.\n\n");
 
 //11. Quantas palavras terminam com o sufixo mente? Utilize substr_count() para realizar a contagem.
     $sufixoMente = substr_count($livro, "mente");
@@ -94,7 +94,7 @@ print("e que o texto passa a ter a palavra "alice" também em letras minúsculas
     print(str_repeat("-", 22) . "\n");
 
     foreach ($citacoes as $personagem => $total) {
-        print(str_pad($personagem, 15) . str_pad(number_format($total, 0, ",", "."), 7, " ", STR_PAD_LEFT) . "\n");
+        print(str_pad($personagem, 15) . str_pad(number_format($total, 0, ",", "."), 7, " ", STR_PAD_LEFT) . "\n\n");
     }
 
 //14 - Identifique qual é a maior palavra presente no livro, considerando a quantidade de letras.
@@ -105,9 +105,7 @@ print("e que o texto passa a ter a palavra "alice" também em letras minúsculas
     $maiorTamanho = 0;
 
     foreach ($livroExplodido as $palavra) {
-        // remove aspas, parênteses, \r etc. (mantém letras e hífen)
         $palavra = trim(preg_replace('/[^\p{L}-]/u', '', $palavra), "-");
-        // o hífen não conta como letra
         $tamanho = mb_strlen(str_replace("-", "", $palavra));
 
         if ($tamanho > $maiorTamanho) {
