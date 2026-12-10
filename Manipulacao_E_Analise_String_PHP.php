@@ -83,8 +83,8 @@ print("e que o texto passa a ter a palavra \"alice\" também em letras minúscul
     $citacoes = [];
 
     foreach ($personagens as $personagem) {
-        $nome = mb_strtolower($personagem);
-        $citacoes[$personagem] = preg_match_all("/\b$nome\b/u", $livroMinusculizado);
+        $nome = ($personagem);
+        $citacoes[$personagem] = preg_match_all("/\b$nome\b/u", $livro);
     }
 
     arsort($citacoes);
