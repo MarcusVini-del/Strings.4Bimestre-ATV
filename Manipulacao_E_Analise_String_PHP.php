@@ -39,7 +39,7 @@
 
     print ("6 - O livro tem " . round(strlen($livro) / 1024) . " kilobytes \n\n");
 
-    print("6 - O livro tem " . mb_strlen($livro) . " caracteres \n\n ");
+    print("6 - O livro tem " . mb_strlen($livro) . " caracteres \n\n");
 
 //7 - Para reflexão: por que a quantidade de bytes e a quantidade de caracteres são diferentes? R: porque um caractere pode ter mais que um kilobyte.
 
